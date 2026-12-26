@@ -331,7 +331,7 @@ can map their buttons to those CHIP-8 keys and have an intuitive interface too.
 If you want to repeat a test often or even automate them, having to use the
 graphical menu just gets in the way. In that case, you can force this ROM to
 select a specific platform by loading a value between `1` and `4` into memory at
-the address `0x1FF` (`512`).
+the address `0x1FF` (`511`).
 
 - `1` - CHIP-8
 - `2` - SUPER-CHIP with modern behaviour
@@ -438,7 +438,7 @@ can map their buttons to those CHIP-8 keys and have an intuitive interface too.
 If you want to repeat a test often or even automate them, having to use the
 graphical menu just gets in the way. In that case, you can force this ROM to
 select a specific platform by loading a value between `1` and `3` into memory at
-the address `0x1FF` (`512`).
+the address `0x1FF` (`511`).
 
 ### 1. `Ex9E DOWN`
 
@@ -531,7 +531,7 @@ can map their buttons to those CHIP-8 keys and have an intuitive interface too.
 If you want to repeat a test often or even automate them, having to use the
 graphical menu just gets in the way. In that case, you can force this ROM to
 select a specific platform by loading a value between `1` and `5` into memory at
-the address `0x1FF` (`512`).
+the address `0x1FF` (`511`).
 
 - `1` - SUPER-CHIP `lores` with modern behaviour
 - `2` - SUPER-CHIP `lores` with legacy behaviour
